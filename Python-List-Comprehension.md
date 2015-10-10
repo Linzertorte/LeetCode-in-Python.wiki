@@ -143,6 +143,7 @@ class Solution(object):
 </code></pre>
 
 [https://leetcode.com/problems/restore-ip-addresses/](https://leetcode.com/problems/restore-ip-addresses/)
+[https://github.com/Linzertorte/LeetCode-in-Python/blob/master/RestoreIPAddresses.py](https://github.com/Linzertorte/LeetCode-in-Python/blob/master/RestoreIPAddresses.py)
 <pre><code>
 class Solution(object):
     def restoreIpAddresses(self, s):
