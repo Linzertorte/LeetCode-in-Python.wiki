@@ -169,7 +169,7 @@ class Solution(object):
 </code></pre>
 
 [https://leetcode.com/problems/combination-sum/](https://leetcode.com/problems/combination-sum/)
-<pre><code
+<pre><code>
 class Solution(object):
     def combinationSum(self, candidates, target):
         candidates = sorted(candidates)
